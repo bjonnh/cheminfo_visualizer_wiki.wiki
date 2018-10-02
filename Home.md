@@ -4,10 +4,10 @@ I'm storing here some notes regarding my experimentations with cheminfo's visual
 
 # Useful repositories
 ## Main ELN Docker
-[https://github.com/cheminfo/roc-eln-docker]
+[https://github.com/cheminfo/roc-eln-docker](https://github.com/cheminfo/roc-eln-docker)
 ## Rest-on-couch
-[https://github.com/cheminfo/rest-on-couch-docker]
+[https://github.com/cheminfo/rest-on-couch-docker](https://github.com/cheminfo/rest-on-couch-docker)
 
 # Install
-Follow instructions here: [https://github.com/cheminfo/roc-eln-docker]
+Follow instructions here: [https://github.com/cheminfo/roc-eln-docker](https://github.com/cheminfo/roc-eln-docker)
 
